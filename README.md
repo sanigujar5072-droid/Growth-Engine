@@ -19,15 +19,15 @@ To test the final production build: `npm run build` and then `npm run preview`.
 
 ## 2. Add or change gallery media and brand logos
 
-Everything is in `src/content.js`:
+All files live in one folder. Put your new photo, logo or video next to `content.js`,
+then edit `content.js`:
 
-- **Brands (logos only):** put the logo in `public/media/logos/` and add a line to `brands`.
-- **Reels and ads (phone frames):** put the file in `public/media/gallery/` and add a line to `reels`.
-- **Product shots (scrapbook board):** same folder, add a line to `scraps`.
+- **Brands (logos only):** add a line to `brands` (for example `logo: "mylogo.webp"`).
+- **Videos (phone frame):** add a line to `reels`.
+- **Photos (scrapbook board):** add a line to `photos`.
 
-Use paths like `media/gallery/my-file.webp` (no leading slash). Keep photos under about
-300 KB (WebP or JPG) and videos as vertical MP4 under about 8 MB. The small tag on each
-item (for example "Product Shot") is just a label: change it to whatever is accurate.
+Use just the file name, like `"perfume.webp"`. Keep photos under about 300 KB (WebP or JPG)
+and videos as vertical MP4 under about 8 MB.
 
 ## 3. Deploy on Netlify
 
@@ -45,6 +45,6 @@ item (for example "Product Shot") is just a label: change it to whatever is accu
 
 ## Where to edit things
 
-- Text, links, services, projects: `src/content.js`
-- Colors and spacing: `src/styles.css` (colors are at the top under `:root`)
-- Page sections: `src/components/`
+- Text, links, services, gallery: `content.js`
+- Colors and spacing: `styles.css` (colors are at the top under `:root`)
+- Page sections: `Hero.jsx`, `Brands.jsx`, `Gallery.jsx` and the other `.jsx` files

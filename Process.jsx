@@ -1,4 +1,4 @@
-import { steps } from "../content.js";
+import { steps } from "./content.js";
 
 export default function Process() {
   return (

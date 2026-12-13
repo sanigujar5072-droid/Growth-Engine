@@ -1,4 +1,4 @@
-import { heroPhotos } from "../content.js";
+import { heroPhotos } from "./content.js";
 
 export default function Hero() {
   return (

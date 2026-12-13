@@ -1,5 +1,5 @@
 import Icon from "./Icons.jsx";
-import { services } from "../content.js";
+import { services } from "./content.js";
 
 export default function Services() {
   return (

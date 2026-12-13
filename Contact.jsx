@@ -1,5 +1,5 @@
 import Icon from "./Icons.jsx";
-import { business } from "../content.js";
+import { business } from "./content.js";
 
 export default function Contact() {
   return (

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import Icon from "./Icons.jsx";
-import { reels, photos } from "../content.js";
+import { reels, photos } from "./content.js";
 
 /* A video inside a phone frame. Plays (muted) while on screen, pauses when off screen.
    Tap the video to pause/play. The button toggles sound. */

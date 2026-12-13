@@ -1,4 +1,4 @@
-import { brands } from "../content.js";
+import { brands } from "./content.js";
 
 // Logo-only strip. Each logo opens the brand's official website in a new tab.
 export default function Brands() {

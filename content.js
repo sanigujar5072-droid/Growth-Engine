@@ -20,15 +20,15 @@ export const navLinks = [
 
 // ---------------------------------------------------------------------------
 // BRANDS (logos only). Order here = order on the site.
-// To add a brand: put its logo in public/media/logos/ and add a line below.
+// To add a brand: put its logo in public/ and add a line below.
 // `name` is only used as hidden alt text for screen readers, it is not shown.
 // ---------------------------------------------------------------------------
 export const brands = [
-  { name: "Jumkey", logo: "media/logos/jumkey.webp", url: "https://jumkey.com/" },
-  { name: "Vajra Accessories", logo: "media/logos/vajra.webp", url: "https://vajraaccessories.in/" },
-  { name: "Tengin", logo: "media/logos/tengin.webp", url: "https://tengin.in/", boost: true },
-  { name: "Crenny Delights", logo: "media/logos/crenny.webp", url: "https://www.crennydelights.com/" },
-  { name: "Rudrax Design Studio & Institute", logo: "media/logos/rudrax.webp", url: "https://rudraxdesign.in/" },
+  { name: "Jumkey", logo: "jumkey.webp", url: "https://jumkey.com/" },
+  { name: "Vajra Accessories", logo: "vajra.webp", url: "https://vajraaccessories.in/" },
+  { name: "Tengin", logo: "tengin.webp", url: "https://tengin.in/", boost: true },
+  { name: "Crenny Delights", logo: "crenny.webp", url: "https://www.crennydelights.com/" },
+  { name: "Rudrax Design Studio & Institute", logo: "rudrax.webp", url: "https://rudraxdesign.in/" },
 ];
 
 // ---------------------------------------------------------------------------
@@ -40,33 +40,33 @@ export const brands = [
 //      { src, alt, tag }   The tag also creates the filter buttons.
 // 3) `heroPhotos` -> the 3 photos stacked in the hero section.
 //
-// To add more: copy your file into public/media/gallery/ and add a line.
-// Use relative paths like "media/gallery/my-file.webp" (no leading slash).
+// To add more: copy your file into public/ and add a line.
+// Use relative paths like "my-file.webp" (no leading slash).
 // Tips: photos as WebP/JPG under ~300 KB, videos as vertical MP4 under ~8 MB.
 // Brand names are intentionally not shown in the gallery.
 // ---------------------------------------------------------------------------
 export const reels = [
   {
-    src: "media/gallery/showcase.mp4",
-    poster: "media/gallery/showcase-poster.jpg",
+    src: "showcase.mp4",
+    poster: "showcase-poster.jpg",
     tag: "Product Showcase Video",
     alt: "Vertical product showcase video",
   },
 ];
 
 export const photos = [
-  { src: "media/gallery/perfume.webp", tag: "Product Shot", alt: "Perfume bottle on a rock at sunset with saffron and citrus" },
-  { src: "media/gallery/rakhi-1.webp", tag: "Ad Creative", alt: "Festive Rakhi ad creative" },
-  { src: "media/gallery/jewel-5.webp", tag: "Product Shot", alt: "Pendant necklace with black drops worn in a courtyard" },
-  { src: "media/gallery/hamper.webp", tag: "Ad Creative", alt: "Festive gift hamper ad creative" },
-  { src: "media/gallery/jewel-1.webp", tag: "Product Shot", alt: "Turquoise bead necklace worn on a cream kurta" },
-  { src: "media/gallery/rakhi-2.webp", tag: "Ad Creative", alt: "Festive Rakhi ad creative, second version" },
+  { src: "perfume.webp", tag: "Product Shot", alt: "Perfume bottle on a rock at sunset with saffron and citrus" },
+  { src: "rakhi-1.webp", tag: "Ad Creative", alt: "Festive Rakhi ad creative" },
+  { src: "jewel-5.webp", tag: "Product Shot", alt: "Pendant necklace with black drops worn in a courtyard" },
+  { src: "hamper.webp", tag: "Ad Creative", alt: "Festive gift hamper ad creative" },
+  { src: "jewel-1.webp", tag: "Product Shot", alt: "Turquoise bead necklace worn on a cream kurta" },
+  { src: "rakhi-2.webp", tag: "Ad Creative", alt: "Festive Rakhi ad creative, second version" },
 ];
 
 export const heroPhotos = [
-  "media/gallery/perfume.webp",
-  "media/gallery/rakhi-1.webp",
-  "media/gallery/jewel-5.webp",
+  "perfume.webp",
+  "rakhi-1.webp",
+  "jewel-5.webp",
 ];
 
 export const services = [

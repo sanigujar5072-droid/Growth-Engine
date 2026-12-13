@@ -1,4 +1,4 @@
-import { business, navLinks } from "../content.js";
+import { business, navLinks } from "./content.js";
 
 export default function Footer() {
   const year = new Date().getFullYear(); // updates automatically

@@ -1,12 +1,12 @@
-import Header from "./components/Header.jsx";
-import Hero from "./components/Hero.jsx";
-import Brands from "./components/Brands.jsx";
-import Gallery from "./components/Gallery.jsx";
-import Services from "./components/Services.jsx";
-import Process from "./components/Process.jsx";
-import About from "./components/About.jsx";
-import Contact from "./components/Contact.jsx";
-import Footer from "./components/Footer.jsx";
+import Header from "./Header.jsx";
+import Hero from "./Hero.jsx";
+import Brands from "./Brands.jsx";
+import Gallery from "./Gallery.jsx";
+import Services from "./Services.jsx";
+import Process from "./Process.jsx";
+import About from "./About.jsx";
+import Contact from "./Contact.jsx";
+import Footer from "./Footer.jsx";
 
 export default function App() {
   return (

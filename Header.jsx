@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import Icon from "./Icons.jsx";
-import { navLinks } from "../content.js";
+import { navLinks } from "./content.js";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
